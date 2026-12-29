@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "task": "Product description for an agility ladder. Facts: 6 m long, 12 rungs, carry bag included, for grass or indoor floors. Max 60 words.",
+    "A": "Faster feet start with better drills. The NorthPeak agility ladder gives you 6 m and 12 rungs to train speed, coordination and footwork in one run. Lay it out on grass or an indoor floor, wherever you practice. When you're done, it goes into the included carry bag and comes with you to the next field.",
+    "B": "Want quicker feet? Lay out the NorthPeak agility ladder and run your first drill. You get 6 m and 12 rungs, enough room to build a rhythm before you turn around. Use it on grass or indoor floors. When practice ends, it packs into the included carry bag, so it's ready for the next session."
+  },
+  {
+    "id": "2",
+    "task": "Reply to a customer who received the wrong item. Facts: they ordered a medium band and got a light one, correct band ships tomorrow, they can keep the light one. Max 60 words.",
+    "A": "Hi Jordan, I'm sorry, we sent you a light band instead of the medium one you ordered. The correct band ships tomorrow, and we'll email you as soon as it's on its way. Please keep the light band, free of charge, to make up for the mistake. Questions before it arrives? Just reply to this email.",
+    "B": "Hi Jordan, you're right, and I'm sorry: you ordered a medium band and we sent a light one. The medium band ships tomorrow. There's nothing to send back. Please keep the light band, which works well for warm-ups. If anything looks wrong when the new one arrives, reply here and I'll fix it."
+  },
+  {
+    "id": "3",
+    "task": "Short 'About us' text for a new store. Facts: sells training and recovery gear, online only, ships to Canada and the US, run by one person. Max 60 words.",
+    "A": "I run NorthPeak on my own. It's an online-only store for training and recovery gear, shipping to Canada and the US. Because there's no big team behind it, your questions come straight to me, and so does the responsibility when something goes wrong. My goal is simple: help you train hard and recover well.",
+    "B": "NorthPeak is one person, not a big company. I sell training and recovery gear online, and I ship to Canada and the US. When you write to NorthPeak, I'm the one who reads it and answers. So if you're not sure what fits your training, ask me before you buy. That's part of the job."
+  },
+  {
+    "id": "4",
+    "task": "Email announcing a restock to a waiting list. Facts: long resistance bands are back, 80 in stock, waiting list gets 24 hours before everyone else. Max 60 words.",
+    "A": "Subject: Long resistance bands: your 24-hour early access. Hi Sam, the long bands are back, and only 80 are available. Because you joined the waiting list, your 24-hour window starts now. Tomorrow, we open sales to everyone. If you want one, this is the best time to order. [Shop long bands now]",
+    "B": "Subject: Long bands are back, and you're first. Hi Sam, you asked us to tell you when the long resistance bands returned. They're here: 80 in stock. The waiting list gets 24 hours before we open sales to everyone, so today is your quiet head start. [Get my long band]"
+  },
+  {
+    "id": "5",
+    "task": "Instagram caption asking followers to choose a colour. Facts: skipping rope, options are black or bright green, vote ends Friday, the winner gets made. Max 60 words.",
+    "A": "Black or bright green? You decide the colour of our next skipping rope. Vote in one word: comment BLACK or GREEN below. Voting closes Friday, and the colour with the most votes is the one we make. Got a training partner with strong opinions? Tag them before it's too late to vote.",
+    "B": "Our next skipping rope has a cable, two handles and one big problem: we can't agree on the colour. Black goes with everything. Bright green is hard to lose in a gym bag. Comment BLACK or GREEN by Friday. We'll make the winner, so choose the one you'd actually use."
+  },
+  {
+    "id": "6",
+    "task": "Safety note for a resistance band. Facts: check for small tears before each use, don't stretch past 2.5 times its length, keep away from children. Max 60 words.",
+    "A": "SAFETY FIRST. Inspect: check the band for small tears before each use. Never use a damaged band. Stretch: go no further than 2.5 times its length, because overstretching can make it break. Store: keep it away from children, during and after your workout. Not sure if a mark is a tear? Don't use it.",
+    "B": "Before every workout: 1. Look for small tears along the whole band. If you find one, stop using it. A damaged band can snap. 2. Never stretch it past 2.5 times its length. A 1 m band should not go beyond 2.5 m. 3. Store it where children can't reach it."
+  },
+  {
+    "id": "7",
+    "task": "Email asking a customer for a review. Facts: bought a foam roller 3 weeks ago, review takes 1 minute, bad reviews are welcome too. Max 60 words.",
+    "A": "Subject: How is the roller, honestly? Hi Maya, you've had your foam roller for 3 weeks, long enough to know if it earns its place. Would you tell other buyers what you think? It takes 1 minute. If something bothers you, say that too. A bad review helps us fix it. [Write my review]",
+    "B": "Subject: 3 weeks in, how is your foam roller? Hi Maya, your roller has been part of your recovery for 3 weeks now, and we'd love to hear how it's going. Leave a quick review, good or bad. It takes 1 minute and helps other athletes choose. [Leave my 1-minute review] Thank you, NorthPeak"
+  },
+  {
+    "id": "8",
+    "task": "Reply to a customer asking for a discount. Facts: no discount codes right now, shipping is free over $50, newsletter members hear about sales first. Max 60 words.",
+    "A": "Hi Chris, thanks for your message. While we don't have a discount code today, you can still save: orders over $50 ship free. Newsletter members also hear about our sales first, and you can sign up on our website. Tell me what you're training for, and I'll help you build your order.",
+    "B": "Hi Chris, thanks for asking. There's no discount code right now, and I'd rather tell you that than send you hunting for one. Two things can still save you money: shipping is free over $50, and newsletter members hear about sales before anyone else. Want help choosing something in the meantime?"
+  },
+  {
+    "id": "9",
+    "task": "Homepage headline and subtext for a recovery gear store. Facts: foam rollers, massage balls and bands, 30-day returns, made for people who train hard. Max 60 words.",
+    "A": "Headline: You trained hard. Now recover like it matters. Subtext: Foam rollers, massage balls and bands for the hour after your workout, when your legs start to complain. Use them at home for 30 days. If they don't earn a spot in your routine, send them back. [Shop recovery gear]",
+    "B": "Headline: Train hard. Recover ready. Subtext: Foam rollers, massage balls and bands for people who don't take it easy. Loosen tight muscles, ease the soreness and get back to training. Not the right fit? You have 30 days to return it. Your next session starts with how you recover today. [Find my recovery gear]"
+  },
+  {
+    "id": "10",
+    "task": "Email to a football coach offering agility cones. Facts: set of 20 cones, $15 per set, 10% off for 5 sets or more, delivery in 1 week. Max 60 words.",
+    "A": "Hi Coach Lee, planning speed and agility drills for the season? A NorthPeak set of 20 cones is $15, enough to mark out several drills at once. Need more for the whole team? Get 10% off when you order 5 sets or more. Delivery takes 1 week. How many sets should I put aside for you?",
+    "B": "Hi Coach Lee, I run NorthPeak, and I sell agility cones for team drills. One set is 20 cones for $15. Order 5 sets or more and you get 10% off, so 100 cones cost $67.50. Delivery takes 1 week. How many players do you train? I can suggest how many sets you need."
+  }
+]

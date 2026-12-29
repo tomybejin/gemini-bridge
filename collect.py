@@ -38,8 +38,8 @@ Say so if you are unsure. Do not praise."""
             print("Text", item["id"], "done")
             break
         except Exception as error:
-            print("Text", item["id"], "try", attempt, "failed:", str(error)[:80])
-            time.sleep(60)
+            print("Text", item["id"], "try", attempt, "failed:", str(error)[:300])
+            time.sleep(120)
 
     time.sleep(15)
 

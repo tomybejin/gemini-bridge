@@ -31,3 +31,5 @@
 - 10 new texts, both versions about the same length
 - Reviews from gemini-3.8-flash only, no backup model
 - The answer key stays separate until after the vote
+- Votes are saved before the answer key is shared
+- Answer key SHA-256: 9f1c2bc1849ab17dd2e20a8535d0bd9d15a0530dc468ba6af6a90fd7cf166ae4
