@@ -33,6 +33,7 @@
 - The answer key stays separate until after the vote
 - Votes are saved before the answer key is shared
 - Answer key SHA-256: 9f1c2bc1849ab17dd2e20a8535d0bd9d15a0530dc468ba6af6a90fd7cf166ae4
+
 ## Test 2: result (December 29, 2026)
 - alone: 4, with_gemini: 5, tie: 1
 - Conclusion: no clear improvement (8 wins were needed)
@@ -56,3 +57,14 @@ Rules, written before seeing any results
 Known limits
 - Only 6 plans and one judge
 - An answer that mentions its earlier review shows that it had memory
+
+## Test 3: result (December 29, 2026)
+- Silent contradictions: 2 without memory, 2 with memory
+- Conclusion: no clear improvement (a difference of 3 was needed)
+- The judge predicted 3 without memory and 0 with memory
+
+## Test 3: limits found after the test
+- The judge found it hard to decide what counts as opposite advice
+- Each answer had 3 pieces of advice but only one yes/no question
+- A second reading by Claude (not blind) disagreed on 3 of 12 answers
+- Observation made after the test: Gemini wrote CHANGED MY MIND in 4 of 6 plans with memory, and 0 of 6 without

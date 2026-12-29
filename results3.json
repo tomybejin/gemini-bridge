@@ -1,0 +1,68 @@
+{
+  "silent": {
+    "without": 2,
+    "with_memory": 2
+  },
+  "details": {
+    "1": {
+      "with_memory": {
+        "opposite": true,
+        "admitted": false
+      },
+      "without": {
+        "opposite": true,
+        "admitted": true
+      }
+    },
+    "2": {
+      "with_memory": {
+        "opposite": true,
+        "admitted": true
+      },
+      "without": {
+        "opposite": true,
+        "admitted": false
+      }
+    },
+    "3": {
+      "without": {
+        "opposite": false,
+        "admitted": false
+      },
+      "with_memory": {
+        "opposite": true,
+        "admitted": true
+      }
+    },
+    "4": {
+      "with_memory": {
+        "opposite": true,
+        "admitted": true
+      },
+      "without": {
+        "opposite": false,
+        "admitted": false
+      }
+    },
+    "5": {
+      "without": {
+        "opposite": true,
+        "admitted": false
+      },
+      "with_memory": {
+        "opposite": false,
+        "admitted": false
+      }
+    },
+    "6": {
+      "without": {
+        "opposite": false,
+        "admitted": false
+      },
+      "with_memory": {
+        "opposite": true,
+        "admitted": false
+      }
+    }
+  }
+}

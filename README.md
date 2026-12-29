@@ -20,5 +20,7 @@ A small MCP server that lets Claude ask Google's Gemini for a second opinion.
 - Claude reports the round number itself, so the limit is a guide
 - Tested on 20 short texts with 2 Gemini models: no clear improvement (alone 9, with Gemini 9, tie 2), see `EXPERIMENT.md`
 - Gemini remembers its last review of the same topic, until the server restarts
-- Next step: test whether the memory reduces contradictions
+- Memory test on 6 plans: no clear improvement (2 silent contradictions with and without memory)
+- Next step: put the server online with Azure
+
 
