@@ -3,9 +3,10 @@
 A small MCP server that lets Claude ask Google's Gemini for a second opinion.
 
 ## What it does
-- Gives Claude one tool, `ask_gemini`
-- Returns a clear message when Gemini fails
-- Limits waiting time and retries
+- `ask_gemini`: asks Gemini a question
+- `review_with_gemini`: asks Gemini to criticize a piece of work, 2 rounds maximum
+- Tries a second model when the first one fails
+- Keeps a private log in `log.txt`
 - Keeps the API key in `.env`, outside the code
 
 ## Setup
@@ -14,5 +15,6 @@ A small MCP server that lets Claude ask Google's Gemini for a second opinion.
 3. Test it with `uv run check.py`
 
 ## Known limits
-- Gemini can be overloaded and return a 503 error
-- Next step: a fallback model
+- The free tier limits how many requests you can send
+- Claude reports the round number itself, so the limit is a guide
+- Next step: automated tests

@@ -1,3 +1,8 @@
-from server import ask_gemini
+from server import ask_gemini, review_with_gemini
 
-print(ask_gemini("In one sentence, wy do athletes use resistance bands?")) 
+plan = "Sell foam rollers online. No return policy. Ads start on day one."
+goal = "Earn the trust of first customers"
+
+print(ask_gemini("Say hello in one short sentence."))
+print(review_with_gemini(plan, goal, 1))
+print(review_with_gemini(plan, goal, 3))
