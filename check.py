@@ -1,3 +1,3 @@
-from server import say_hello
+from server import ask_gemini
 
-print(say_hello("Tomy"))    
+print(ask_gemini("In one sentence, wy do athletes use resistance bands?")) 
