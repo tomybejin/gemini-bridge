@@ -10,7 +10,12 @@ mcp = MCPServer("gemini-bridge")
 def ask_gemini(question: str) -> str:
     """Ask Google's Gemini a question and return its answer. Use it for a second opinion."""
     try:
-        client = genai.Client()
+        client = genai.Client(
+            http_options={
+                "timeout": 70000,
+                "retry_options": {"attempts": 2}
+            }
+        )
         interaction = client.interactions.create(
             model="gemini-3.8-flash",
             input=question,
