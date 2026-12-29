@@ -8,6 +8,7 @@ A small MCP server that lets Claude ask Google's Gemini for a second opinion.
 - Tries a second model when the first one fails
 - Keeps a private log in `log.txt`
 - Keeps the API key in `.env`, outside the code
+- Automated tests run on GitHub at every push
 
 ## Setup
 1. Install uv, then run `uv sync`
@@ -17,4 +18,4 @@ A small MCP server that lets Claude ask Google's Gemini for a second opinion.
 ## Known limits
 - The free tier limits how many requests you can send
 - Claude reports the round number itself, so the limit is a guide
-- Next step: automated tests
+- Next step: measure whether Gemini's reviews improve the work
