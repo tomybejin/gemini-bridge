@@ -43,3 +43,16 @@
 - Still one judge and 10 short texts, so a small improvement could be missed
 - Claude wrote both versions and knew which was which
 - Some texts in both versions added small details that were not in the facts
+
+## Test 3: does memory reduce contradictions?
+Rules, written before seeing any results
+- 6 invented plans, reviews from gemini-3.8-flash only
+- Each improved plan is reviewed with memory and without memory
+- Silent contradiction: round 2 advises the opposite of round 1 without saying so
+- One judge (me), with the order hidden
+- Promising: memory has at least 3 fewer silent contradictions
+- Anything else: no clear improvement
+
+Known limits
+- Only 6 plans and one judge
+- An answer that mentions its earlier review shows that it had memory
