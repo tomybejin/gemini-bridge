@@ -1,0 +1,52 @@
+[
+  {
+    "task": "Product description for a massage ball. Facts: firm rubber, 6.5 cm, 150 g, made for runners' calves. Max 60 words.",
+    "alone": "Tight calves after a run? Place this ball under your calf, lean in and roll slowly. The NorthPeak massage ball is firm rubber, 6.5 cm wide and only 150 g, so it reaches small sore spots and fits in a running shoe when you travel. Made for runners' calves. If you prefer gentle pressure, note that this ball is firm.",
+    "with_gemini": "Tight calves slowing you down? Roll them out with the NorthPeak massage ball. Its firm rubber puts deep pressure right where runners need it, and at 6.5 cm wide, it targets one sore spot at a time. It weighs just 150 g. Place it under your calf, press down and roll slowly."
+  },
+  {
+    "task": "Reply to a customer whose order is 5 days late. Facts: delayed by the carrier, now expected Thursday, shipping fee refunded. Max 60 words.",
+    "alone": "Hi Sam, I'm sorry. Your order should have arrived 5 days ago. The carrier delayed it, and it's now expected on Thursday. I've refunded your shipping fee, since you didn't get the delivery you paid for. If it isn't there by Thursday evening, reply to this email and I'll follow up with the carrier myself.",
+    "with_gemini": "Hi Sam, I apologize for the 5-day delay on your order. The carrier caused it, but making it right is on us, so we've refunded your shipping fee. Your parcel is now expected on Thursday. If it hasn't arrived by then, contact us and we'll look into it right away."
+  },
+  {
+    "task": "Return policy for an online store. Facts: 30 days from delivery, used items accepted, customer pays return shipping, refund within 5 business days. Max 60 words.",
+    "alone": "Try it for 30 days. If it isn't right for you, send it back, even if you've used it. 1. Email us within 30 days of delivery. 2. Mail the item back (you pay return shipping). 3. We refund you within 5 business days of receiving it. No need to explain why.",
+    "with_gemini": "To start a return, email us your order number within 30 days of delivery. Used items are accepted. You pay the return shipping. Once we receive the item, you get your refund within 5 business days."
+  },
+  {
+    "task": "Instagram caption for a foam roller launch. Facts: store opens Monday, 30-day returns, made for sore legs after training. Max 60 words.",
+    "alone": "Stairs hurt the day after leg day? We made this for you. The NorthPeak foam roller, for sore legs after training. Store opens Monday. Try it for 30 days, and send it back if it's not for you. Which hurts most after your workout: quads, calves or hamstrings? Tell us below.",
+    "with_gemini": "Leg day was great. The next morning, not so much. Meet the NorthPeak foam roller, made for sore legs after training. Drops Monday. Try it for 30 days, and return it if it's not for you. Tag the friend who never skips leg day."
+  },
+  {
+    "task": "Email asking a gym to test products. Facts: 5 free foam rollers, 2-week test, honest feedback wanted, no obligation to buy. Max 60 words.",
+    "alone": "Hi Alex, I run NorthPeak, a small new recovery brand. Could I drop off 5 free foam rollers for your members to try for 2 weeks? All I'd ask for is honest feedback, good or bad. There's no obligation to buy anything. If you're open to it, which day this week suits you for a quick drop-off?",
+    "with_gemini": "Hi Alex, would your members like to try 5 free foam rollers for 2 weeks? I run NorthPeak, a new recovery brand, and I'm looking for honest feedback, with no obligation to buy. Just reply with your address and the best day, and I'll get them to you."
+  },
+  {
+    "task": "Reply to a public 2-star review saying the foam roller is too hard. Facts: the roller is firm by design, 30-day returns, a towel around it softens the pressure. Max 60 words.",
+    "alone": "Thanks for the honest review, Maya. This roller is firm by design, and that isn't comfortable for everyone. Wrapping a towel around it softens the pressure, so it may be worth one more try. If it's still too hard, you can return it within 30 days. Just send us a message and we'll help.",
+    "with_gemini": "We hear you, Maya. This roller is firm by design, to press deep into sore muscles, but it should still feel right for you. Try wrapping it in a towel to soften the pressure. If it's still too hard, you're covered by our 30-day returns. Message us and we'll get it started."
+  },
+  {
+    "task": "Email to a customer who left items in the cart. Facts: cart saved for 7 days, free shipping over $50, 30-day returns. Max 60 words.",
+    "alone": "Subject: Your cart is saved for 7 days. Hi Sam, you left a few things behind, so we've kept them for you until next week. Two things that may help you decide: shipping is free over $50, and you have 30 days to return anything. Pick up where you left off: [View my cart]",
+    "with_gemini": "Subject: Ready when you are. Hi Sam, your cart is still here, and we'll keep it for 7 days. Shipping is free on orders over $50, and if something isn't right, you have 30 days to return it. [Complete my order]"
+  },
+  {
+    "task": "FAQ answer: which resistance band should I choose? Facts: light for warm-ups and rehab-style exercises, medium for arms and shoulders, heavy for legs and hips. Max 60 words.",
+    "alone": "Choose by the muscle you're training. Light: warm-ups and rehab-style exercises. Medium: arms and shoulders. Heavy: legs and hips. Between two? Take the lighter one. If you can't control the band on the way back, it's too heavy. Recovering from an injury? Ask your physiotherapist first.",
+    "with_gemini": "Light band: warm-ups and rehab-style exercises. Medium band: arms and shoulders. Heavy band: legs and hips. Training your whole body? You'll likely want more than one. If you're unsure between two, start with the lower level and move up once the exercise feels easy."
+  },
+  {
+    "task": "Email asking a supplier for a quote. Facts: 200 firm rubber massage balls, 6.5 cm, 2 samples wanted first, need price, delivery time to Montreal and payment terms. Max 60 words.",
+    "alone": "Subject: Quote request, 200 massage balls. Hello, please quote for 200 firm rubber massage balls, 6.5 cm. Could you confirm: 1. Price per unit and total. 2. Delivery time to Montreal. 3. Payment terms. 4. Cost of 2 samples, sent first. We'll decide on the full order after testing the samples. Thank you.",
+    "with_gemini": "Subject: Samples and quote, 200 massage balls. Hello, we'd like to test 2 samples of a firm rubber massage ball, 6.5 cm, before ordering 200. Please send us: 1. Sample cost. 2. Price for 200. 3. Shipping cost and delivery time to Montreal. 4. Payment terms. Thank you."
+  },
+  {
+    "task": "Ad text for a skipping rope. Facts: 3 m adjustable cable, good for beginners, $18, 30-day returns. Max 60 words.",
+    "alone": "Haven't skipped since school? Good place to start. The NorthPeak rope has a 3 m cable you adjust to your height, so you trip less while you learn. $18. 30 days to change your mind. Start with one minute a day. Get yours.",
+    "with_gemini": "Learn to skip without fighting your rope. The NorthPeak rope has a 3 m cable that adjusts to your height, so it's easy to start, even as a beginner. Just $18, with 30 days to return it if it's not for you. Order yours and start today."
+  }
+]

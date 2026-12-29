@@ -15,3 +15,16 @@
 ## Weak points
 - Only one judge and 10 texts
 - Claude writes both versions and knows about the experiment
+
+## Result (December 29, 2026)
+- alone: 5, with_gemini: 4, tie: 1
+- Conclusion: no clear improvement (8 wins were needed)
+
+## Limits found during the test
+- All 10 reviews came from the backup model, gemini-3.5-flash-lite
+- The with_gemini texts were shorter and written later
+- Only short texts were tested, not plans or decisions
+- The judge opened the file with the labels by accident, so the test may not have been fully blind
+
+## Next test
+- Same rules, new texts, gemini-3.8-flash only, no backup model
