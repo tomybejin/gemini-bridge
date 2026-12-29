@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "task": "Product description for an agility ladder. Facts: 6 m long, 12 rungs, carry bag included, for grass or indoor floors. Max 60 words.",
+    "draft": "The NorthPeak agility ladder is 6 m long and has 12 rungs. You can use it on grass or on indoor floors. It is good for footwork training. A carry bag is included, so you can take it with you to practice."
+  },
+  {
+    "id": "2",
+    "task": "Reply to a customer who received the wrong item. Facts: they ordered a medium band and got a light one, correct band ships tomorrow, they can keep the light one. Max 60 words.",
+    "draft": "Hello, we are sorry for the mistake with your order. You should have received a medium band. We will ship the correct one tomorrow. You can keep the light band. Thank you for telling us, and sorry again for the trouble."
+  },
+  {
+    "id": "3",
+    "task": "Short 'About us' text for a new store. Facts: sells training and recovery gear, online only, ships to Canada and the US, run by one person. Max 60 words.",
+    "draft": "NorthPeak is an online store for training and recovery gear. We ship to Canada and the US. The store is run by one person who cares about quality and service. We want to help athletes train and recover better."
+  },
+  {
+    "id": "4",
+    "task": "Email announcing a restock to a waiting list. Facts: long resistance bands are back, 80 in stock, waiting list gets 24 hours before everyone else. Max 60 words.",
+    "draft": "Hello, our long resistance bands are back in stock. We have 80 of them. Because you are on the waiting list, you can order 24 hours before everyone else. Click the link below to order yours before they sell out."
+  },
+  {
+    "id": "5",
+    "task": "Instagram caption asking followers to choose a colour. Facts: skipping rope, options are black or bright green, vote ends Friday, the winner gets made. Max 60 words.",
+    "draft": "We are making a new skipping rope and we need your help. Should it be black or bright green? Vote in the comments before Friday. The colour with the most votes is the one we will make. Tell your friends to vote too!"
+  },
+  {
+    "id": "6",
+    "task": "Safety note for a resistance band. Facts: check for small tears before each use, don't stretch past 2.5 times its length, keep away from children. Max 60 words.",
+    "draft": "Please check your band for small tears before each use. Do not stretch the band to more than 2.5 times its length. Keep the band away from children. If the band is damaged, do not use it, because it could break and hurt you."
+  },
+  {
+    "id": "7",
+    "task": "Email asking a customer for a review. Facts: bought a foam roller 3 weeks ago, review takes 1 minute, bad reviews are welcome too. Max 60 words.",
+    "draft": "Hello, you bought a foam roller from us 3 weeks ago. We hope you like it. Could you leave us a review? It only takes 1 minute. Good or bad, your opinion helps us and other customers. Thank you for your support."
+  },
+  {
+    "id": "8",
+    "task": "Reply to a customer asking for a discount. Facts: no discount codes right now, shipping is free over $50, newsletter members hear about sales first. Max 60 words.",
+    "draft": "Hello, thank you for your message. We do not have any discount codes right now. However, shipping is free on orders over $50. You can also join our newsletter to hear about our sales first. Let us know if you have other questions."
+  },
+  {
+    "id": "9",
+    "task": "Homepage headline and subtext for a recovery gear store. Facts: foam rollers, massage balls and bands, 30-day returns, made for people who train hard. Max 60 words.",
+    "draft": "Headline: Recover better with NorthPeak. Subtext: We sell foam rollers, massage balls and bands for people who train hard. Our products help you recover after your workouts. Try them for 30 days, and return them if you are not happy."
+  },
+  {
+    "id": "10",
+    "task": "Email to a football coach offering agility cones. Facts: set of 20 cones, $15 per set, 10% off for 5 sets or more, delivery in 1 week. Max 60 words.",
+    "draft": "Hello Coach, I run NorthPeak and we sell agility cones. A set has 20 cones and costs $15. If you buy 5 sets or more, you get 10% off. We deliver in 1 week. Please let me know if you are interested in ordering some for your team."
+  }
+]

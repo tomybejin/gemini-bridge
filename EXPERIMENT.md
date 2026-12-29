@@ -26,5 +26,8 @@
 - Only short texts were tested, not plans or decisions
 - The judge opened the file with the labels by accident, so the test may not have been fully blind
 
-## Next test
-- Same rules, new texts, gemini-3.8-flash only, no backup model
+## Test 2: rules, written before seeing any results
+- Same rules and same goal as test 1: 8 or more wins for `with_gemini`
+- 10 new texts, both versions about the same length
+- Reviews from gemini-3.8-flash only, no backup model
+- The answer key stays separate until after the vote
