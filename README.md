@@ -18,5 +18,6 @@ A small MCP server that lets Claude ask Google's Gemini for a second opinion.
 ## Known limits
 - The free tier limits how many requests you can send
 - Claude reports the round number itself, so the limit is a guide
-- Tested on 10 short texts: one Gemini review gave no clear improvement (4 wins out of 10), see `EXPERIMENT.md`
-- Next step: test again with gemini-3.8-flash only, then give Gemini a memory between rounds
+- Tested on 20 short texts with 2 Gemini models: no clear improvement (alone 9, with Gemini 9, tie 2), see `EXPERIMENT.md`
+- Next step: give Gemini a memory between rounds
+

@@ -33,3 +33,13 @@
 - The answer key stays separate until after the vote
 - Votes are saved before the answer key is shared
 - Answer key SHA-256: 9f1c2bc1849ab17dd2e20a8535d0bd9d15a0530dc468ba6af6a90fd7cf166ae4
+## Test 2: result (December 29, 2026)
+- alone: 4, with_gemini: 5, tie: 1
+- Conclusion: no clear improvement (8 wins were needed)
+- The judge predicted 5 wins before voting
+- Both tests together: alone 9, with_gemini 9, tie 2
+
+## Test 2: limits
+- Still one judge and 10 short texts, so a small improvement could be missed
+- Claude wrote both versions and knew which was which
+- Some texts in both versions added small details that were not in the facts

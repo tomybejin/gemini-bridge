@@ -1,0 +1,43 @@
+{
+  "1": {
+    "A": "with_gemini",
+    "B": "alone"
+  },
+  "2": {
+    "A": "with_gemini",
+    "B": "alone"
+  },
+  "3": {
+    "A": "with_gemini",
+    "B": "alone"
+  },
+  "4": {
+    "A": "with_gemini",
+    "B": "alone"
+  },
+  "5": {
+    "A": "with_gemini",
+    "B": "alone"
+  },
+  "6": {
+    "A": "with_gemini",
+    "B": "alone"
+  },
+  "7": {
+    "A": "alone",
+    "B": "with_gemini"
+  },
+  "8": {
+    "A": "with_gemini",
+    "B": "alone"
+  },
+  "9": {
+    "A": "alone",
+    "B": "with_gemini"
+  },
+  "10": {
+    "A": "with_gemini",
+    "B": "alone"
+  },
+  "salt": "424c4b14c0e45b4754f2384c35786e9f"
+}
