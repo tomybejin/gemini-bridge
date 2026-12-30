@@ -32,4 +32,6 @@ jobs:
       - name: Publish the image
         run: |
           echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u ${{ github.actor }} --password-stdin
-          docker push --all-tags $IMAGE
+                    docker push $IMAGE:${{ github.sha }}
+          docker push $IMAGE:latest
+          
