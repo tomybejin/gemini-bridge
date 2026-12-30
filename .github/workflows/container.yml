@@ -1,0 +1,35 @@
+name: Container
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  packages: write
+
+env:
+  IMAGE: ghcr.io/tomybejin/gemini-bridge
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get the code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Build the image
+        run: docker build -t $IMAGE:latest -t $IMAGE:${{ github.sha }} .
+
+      - name: Check that the lock works
+        run: |
+          docker run -d -p 8000:8000 -e BRIDGE_TOKEN=${{ github.sha }} $IMAGE:latest
+          sleep 8
+          CODE=$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8000/mcp)
+          echo "Answer without a token: $CODE"
+          test "$CODE" = "401"
+
+      - name: Publish the image
+        run: |
+          echo "${{ secrets.GITHUB_TOKEN }}" | docker login ghcr.io -u ${{ github.actor }} --password-stdin
+          docker push --all-tags $IMAGE
