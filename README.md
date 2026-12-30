@@ -29,6 +29,8 @@ No clear improvement so far. The rules were written before the results: see [EXP
 
 ## Folders
 - `server.py`: the MCP server
+- `web.py`: the online version, with the token check
+- `Dockerfile`: how the container is built
 - `tests`: automated tests
 - `experiments`: rules, data and programs (run them from inside this folder)
 - `lessons`: small practice files
@@ -38,6 +40,13 @@ No clear improvement so far. The rules were written before the results: see [EXP
 - Claude reports the round number itself, so the limit is a guide
 - Small tests with one judge
 
-Built with AI guidance while learning. Next step: put the server online with Azure.
+## Online version
+The server also runs online in Azure Container Apps (Toronto region).
+- GitHub Actions builds the container and publishes it
+- Every request needs a secret token. Without it, the server answers `401`
+- It sleeps when nobody uses it, to keep the cost low
+- Gemini's memory is lost when the server sleeps or restarts
+
+Built with AI guidance while learning.
 
 
